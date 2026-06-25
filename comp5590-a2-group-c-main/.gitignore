@@ -1,0 +1,7 @@
+.idea/
+comp5590-a2-group-c.iml
+out/
+.classpath
+.project
+*.class
+test-lib/

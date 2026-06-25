@@ -1,0 +1,220 @@
+\documentclass[12pt]{article}
+
+%Packages
+\usepackage[a4paper, top=2.5cm, bottom=2.5cm, left=2cm, right=2cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{titlesec}
+
+\titlespacing*{\section}{0pt}{1em}{0.5em}
+\titlespacing*{\subsection}{0pt}{0.75em}{0.25em}
+
+% Fixing indentation on paragraphs
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+% Setting header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+
+
+\begin{document}
+
+{\Large \textbf{Software Development A3}}\\
+\textbf{ForgottenScream}\\
+\textbf{May 1st, 2025}
+
+\vspace*{1em}
+
+\tableofcontents
+\newpage
+
+% ---------------------
+% SECTION: Introduction
+% ---------------------
+
+\section{Introduction}
+
+This individual report will consist of my contributions to the group project and
+my reflection upon the work completed by myself and my group as a team.
+
+% --------------------------
+% SECTION: Reflections on A1
+% --------------------------
+
+\section{Reflections on A1}
+
+Assignment 1 focused on the user stories and conversations with the client,
+followed by a presentation as a team to highlight the processed user stories and
+the scope we set for the completion of the project.
+
+Each member of the group completed two user stories, evaluating each other's work
+to ensure the user stories were accurate and concise.
+
+I took on the role of creating the PowerPoint, structuring and filling in the
+user stories that my teammates had written, each in their own section for
+organisational purposes.
+
+Finally we presented the PowerPoint to our class and supervisor, explaining in
+detail our user stories and the scope of what we would implement.
+
+I also answered a question regarding the Multi-Factor Authentication solution to
+the Logging In user story.
+
+% -------------------------------------
+% SECTION: Reflections on A2 - Sprint 1
+% -------------------------------------
+
+\section{Reflections on A2 - Sprint 1}
+For the first sprint of A3, we as a team held in-person meetings and assigned
+roles for each team member. 
+
+\subsection{Feature Implementation}
+I took on the implementation of entering a doctor into the database which also
+included the JUnit Tests. As it was the first sprint we noted that the workload
+was lighter so we focused on getting the features and database functions
+completed as soon as possible. 
+
+\subsection{Managing Git}
+In the first sprint, we as a team were still trying to figure out how to use Git
+efficiently, including making effective commits and learning to work at the same
+time while simultaneously committing improvements for various areas of the project.
+
+\subsection{Leading Documentation}
+As I was one of the team members implementing the features and JUnit tests, I
+also took on creating the JUnit Documentation which would highlight the individual
+tests and their effectiveness.
+
+% -------------------------------------
+% SECTION: Reflections on A2 - Sprint 2
+% -------------------------------------
+
+\section{Reflections on A2 - Sprint 2}
+For the second sprint of A2, we as a team held more in-person meetings with longer
+duration as we took the time to synchronise our workflow, the usage of the IDE
+and ensure the work
+
+\subsection{Feature Implementation}
+In the second sprint of A2, I maintained the role of implementing the
+``Enter a new Patient'' feature which included assigning a doctor to the patient
+from the list of doctors available.
+
+\subsection{Managing Git}
+In the second sprint we sat down in one of the meetings and cleaned up the
+repository, introducing branches which streamlined the development process
+entirely. At this stage everyone was more confident with managing their local
+git repositories and learnt how to use the branches effectively so there were
+no merge conflicts.
+
+\subsection{Leading Documentation}
+Similar to the first sprint, our new team member Korede, Joseph and I wrote the
+JUnit documentation to highlight how we tested the new features. We noticed that
+in the first sprint we did not do erroneous testing but did not add any negative
+testing in this sprint either. We focused on regression testing and functional
+testing with the focus of completion within the time constraints.
+
+% -------------------------------------
+% SECTION: Reflections on A2 - Sprint 3
+% -------------------------------------
+
+\section{Reflections on A2 - Sprint 3}
+For the final sprint, I decided to take on more responsibility than what my role
+entailed as I felt there was code that should be optimised and refactored not
+only for performance but for compatibility with other databases as well such as
+MariaDB. While this is not in the specification I needed this functionality for
+the database to work on my system so this motivation lead me to optimize the
+database class in its entirety. I also assisted with optimising the code for the
+frames to ensure consistency and correct positioning for the different elements
+inside the frame.
+
+\subsection{Feature Implementation}
+In the final sprint, I took on the 'View all patients with summary information'
+which included rewriting a bit of the code for the frame to ensure it was
+displayed correctly.
+
+As a team we all took to cleaning up the JUnit tests and other features
+implemented in past sprints to ensure full functionality.
+
+I also added visual feedback to the frames when a button was pressed to submit
+or update data in the database to show confirmation to the user which I believe
+is really important.
+
+The Admin Portal page also needed a message board to preview the messages sent
+to the user so I added that as well.
+
+\subsection{Managing Git}
+At this stage of the project all members of the team were confident in using Git.
+I ensured everyone would update their local repositories to have the most recent
+changes. This was important as everyone's work depended on each other so in the
+final sprint a lot of the code being optimised or written needed to reach
+everyone before they took on more work to avoid merge conflicts.
+
+\subsection{Leading Documentation}
+The final sprint required more documentation, so like before I wrote the tests
+for my feature that I implemented, but we as a team also wrote the Code Assurance
+Quality documentation which followed the ``Problem, Solution, Testing``
+methodology. We each wrote two problems we had noticed throughout the project
+and the solutions we came up with. I mentioned the optimisation of the database
+class as well as being able to connect to the other database in a more efficient
+manner.
+
+\vspace{1em}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{assets/database_optimisation.png}
+    \caption{Database connection logic in Java using MySQL and MariaDB}
+    \label{fig:dbcode}
+\end{figure}
+
+% -------------------------------------
+% SECTION: Group Work
+% -------------------------------------
+\newpage
+\section{Group Work}
+As a group I feel we persevered and created a final submission that reflected
+our efforts, not only in terms of the work by each team member, but by the
+amount of learning we were able to do in a practical environment.
+
+I feel that the meetings and collaboration really showed how we were able to work
+well together as a team and help each other improve as time went on. We learnt
+and applied the correct practices for Git which was one of the challenges at the
+time and we ensured that we followed the specification and coding practices
+throughout the code, i.e. testing, documentation, javadoc.
+
+\section{Individual Performance}
+My individual performance had moments where my performance was limited within
+the group. While I had noticed we did not include erroneous testing in the first
+sprint, I did not ensure that it was implemented in the next sprints despite
+documenting it in the JUnit documentation.
+
+While I made sure to help everyone set up their IDEs and Git on their machines
+and ensured constructive communication, I did not always communicate my
+mistakes. Instead I would try to fix them before bringing it up with my teammates
+which I understand is counterintuitive as they are there to support me as much
+as I am there to support them.
+
+Finally, while I did optimise the database class and the frames despite my role
+being the feature implementer, I could have optimised further some of the
+features my other teammates had created as well as improve the JUnit testing and
+some of the javadoc.
+
+\section{Future Improvements}
+The submitted program definitely had areas of improvement. The efficiency of the
+development of the frames is a priority as the optimisation and further
+development of the frames were only completed later on in the project and not
+during the project.
+
+The code quality could also be improved as there was refactoring and
+optimisation that could have been done in the database class but was left out
+due to time constraints.
+
+Finally the documentation should have also been prioritised further, especially
+in the code itself as the javadoc written for the classes and methods were not
+as consistent as they should have been. 
+
+\end{document}
